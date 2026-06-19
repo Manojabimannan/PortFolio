@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ExpertHealth | Manoj A Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/tech-ats.css">
+</head>
+<body>
+  <canvas id="canvas-bg"></canvas>
+  <div class="page">
+    <header class="site-header">
+      <div class="brand">Manoj A <span>/ ExpertHealth</span></div>
+    </header>
+    <article class="project-hero" id="project-content">
+      <a href="../index.html#projects" class="back-link">← Back to Portfolio</a>
+      <p>Loading...</p>
+    </article>
+  </div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="../js/three-scene.js"></script>
+  <script>
+    fetch('../api/projects/experthealth.json')
+      .then(r => r.json())
+      .then(p => {
+        document.getElementById('project-content').innerHTML = `
+          <a href="../index.html#projects" class="back-link">← Back to Portfolio</a>
+          <span class="project-status status-${p.status}">${p.status}</span>
+          <h1 class="section-title">${p.name}</h1>
+          <p class="project-subtitle">${p.subtitle} · ${p.period}</p>
+          <p class="project-desc">${p.description}</p>
+          <div class="metrics-row">
+            <div class="metric"><div class="metric-value">3</div><div class="metric-label">Portals</div></div>
+            <div class="metric"><div class="metric-value">WS</div><div class="metric-label">Real-time</div></div>
+            <div class="metric"><div class="metric-value">JWT</div><div class="metric-label">Security</div></div>
+          </div>
+          <div class="tech-tags">${p.techStack.map(t => `<span class="tech-tag">${t}</span>`).join('')}</div>
+          <ul class="highlight-list">${p.highlights.map(h => `<li>${h}</li>`).join('')}</ul>
+        `;
+      });
+  </script>
+</body>
+</html>

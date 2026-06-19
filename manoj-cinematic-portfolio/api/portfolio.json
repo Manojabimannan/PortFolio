@@ -1,0 +1,70 @@
+{
+  "profile": {
+    "name": "Manoj A",
+    "title": "Java Platform Engineer | Microservices & Cloud (AWS)",
+    "tagline": "Architecting cloud-native enterprise platforms that scale",
+    "location": "Thuraiyur, Tamil Nadu, India",
+    "email": "manojabhimanyuu@gmail.com",
+    "phone": "+91 6382874156",
+    "linkedin": "https://linkedin.com/in/manoj-a",
+    "github": "https://github.com/manoj-a",
+    "yearsExperience": 2,
+    "summary": "Java Full Stack Developer building cloud-native, microservices-based enterprise platforms (CRM, ERP, Healthcare) using Spring Boot, Angular, and AWS. Delivered 25+ secure REST APIs serving 500+ active users with 99.9% uptime.",
+    "avatar": "/assets/profile.png",
+    "marquee": "/assets/linkedin-marquee.png"
+  },
+  "stats": [
+    { "label": "REST APIs Built", "value": "25+", "icon": "api" },
+    { "label": "Active Users", "value": "500+", "icon": "users" },
+    { "label": "Uptime", "value": "99.9%", "icon": "uptime" },
+    { "label": "Deploy Speed", "value": "40%", "icon": "speed", "note": "faster CI/CD" }
+  ],
+  "skills": {
+    "programming": ["Java 8+", "Python", "JavaScript", "TypeScript", "HTML", "CSS"],
+    "frontend": ["Angular 17", "RxJS", "Reactive Forms", "JSP"],
+    "backend": ["Spring Boot", "Spring MVC", "Spring Batch", "Servlets"],
+    "microservices": ["REST APIs", "Spring Cloud", "Eureka", "API Gateway", "Config Server", "WebClient"],
+    "databases": ["MySQL", "MongoDB", "MariaDB", "H2"],
+    "security": ["JWT", "RBAC", "OAuth2"],
+    "messaging": ["Apache Kafka", "RabbitMQ"],
+    "cloudDevOps": ["AWS", "Docker", "Kubernetes", "Jenkins", "CI/CD"],
+    "tools": ["Maven", "Git", "GitHub", "VS Code", "Eclipse"]
+  },
+  "experience": [
+    {
+      "id": "softwig",
+      "role": "Full Stack Developer",
+      "company": "Softwig, India",
+      "period": "Jun 2023 – Present",
+      "highlights": [
+        "Cloud-native enterprise platforms with Angular and Spring Boot microservices",
+        "25+ secure RESTful APIs with 99.9% uptime for 500+ users",
+        "Kafka & RabbitMQ event-driven architecture",
+        "Docker on AWS with Jenkins CI/CD — 40% faster deployments"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Tech Information Technology",
+      "institution": "SRM Valliammai Engineering College",
+      "year": 2023,
+      "score": "CGPA 7.23"
+    }
+  ],
+  "voiceoverScript": {
+    "intro": "Initializing portfolio sequence. I am Manoj A, Java Platform Engineer specializing in microservices and cloud architecture on AWS.",
+    "experience": "Over two years, I have architected enterprise CRM, ERP, and healthcare platforms serving five hundred plus active users with ninety-nine point nine percent uptime.",
+    "projects": "From MySaleza CRM to ExpertHealth and NexusERP, I build secure, scalable systems that power real business outcomes.",
+    "closing": "Welcome to my cinematic portfolio. Explore each project module or connect via LinkedIn."
+  },
+  "meta": {
+    "version": "1.0.0",
+    "apiBase": "/api",
+    "endpoints": {
+      "portfolio": "/api/portfolio.json",
+      "projects": "/api/projects.json",
+      "projectBySlug": "/api/projects/{slug}.json"
+    }
+  }
+}

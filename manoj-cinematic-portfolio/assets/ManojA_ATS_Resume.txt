@@ -1,0 +1,50 @@
+MANOJ A
+Java Full Stack Developer | Microservices | Cloud AWS
+Thuraiyur, Tamil Nadu, India | manojabhimanyuu@gmail.com | +91 6382874156
+
+PROFESSIONAL SUMMARY
+Java Full Stack Developer with 2+ years of experience building cloud-native, microservices-based enterprise platforms (CRM, ERP, and Healthcare) using Spring Boot, Angular, and AWS. Proven in delivering secure, scalable REST APIs, CI/CD pipelines, and distributed systems supporting 500+ active users in production environments.
+
+TECHNICAL SKILLS
+Programming: Java (1.8+), Python, JavaScript, HTML, CSS
+Frontend: Angular 17, TypeScript, RxJS, Reactive Forms, JSP
+Backend: Spring Boot, Spring MVC, Servlets, Spring Batch
+Microservices: REST APIs, Spring Cloud, Eureka, API Gateway, Config Server, WebClient
+Databases: MySQL, MongoDB, MariaDB, H2
+Security: JWT Authentication, Role-Based Access Control (RBAC)
+Messaging: RabbitMQ, Apache Kafka
+Cloud & DevOps: AWS, Docker, Kubernetes, Jenkins, CI/CD Pipelines
+Build & Tools: Maven, Git, GitHub, SVN, Eclipse, STS, VS Code
+Methodologies: Agile, Scrum, SDLC
+
+PROFESSIONAL EXPERIENCE
+Full Stack Developer | Softwig, India | Jun 2023 – Present
+- Designed and developed cloud-native enterprise platforms using Angular and Spring Boot microservices
+- Built and maintained 25+ secure RESTful APIs serving 500+ active users with 99.9% uptime
+- Integrated MySQL, MongoDB, and MariaDB for high-availability workloads
+- Implemented Apache Kafka and RabbitMQ for event-driven communication
+- Containerized applications using Docker and deployed on AWS
+- Automated CI/CD pipelines using Jenkins, reducing deployment cycles by 40%
+
+PROJECT EXPERIENCE
+MySaleza — Enterprise CRM Platform | Dec 2024 – Jan 2026
+Tech: Angular 17, Spring Boot, Microservices, MySQL, RabbitMQ, AWS
+- Architected microservices for Lead, Account, Opportunity, Product, Inventory, Campaign
+- JWT authentication and RBAC across REST APIs
+- MySQL optimization improved response time by 30%
+- RabbitMQ async workflows; AWS Docker deployment with Jenkins CI/CD
+
+ExpertHealth — Healthcare Management System
+- Role-based portals for Doctor, Patient, Admin
+- REST APIs for appointments, records, prescriptions
+- JWT + RBAC for HIPAA-aligned security; WebSocket real-time notifications
+
+NexusERP — Telecom ERP Platform | Ongoing
+- Multi-tenant ERP: Company, Customer, Employee, Project modules
+- Spring Cloud microservices with fine-grained JWT RBAC
+- Bulk data import and document management
+
+EDUCATION
+B.Tech Information Technology | SRM Valliammai Engineering College | 2023 | CGPA 7.23
+HSC | Sowdambikaa Matric HSS, Trichy | 2018 | 61%
+SSLC | Sowdambikaa Matric HSS, Trichy | 2016 | 82%

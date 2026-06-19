@@ -1,0 +1,166 @@
+/* Marvel / Hollywood cinematic background layers */
+
+.cinematic-bg-base {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 20%, rgba(0, 80, 160, 0.25) 0%, transparent 55%),
+    radial-gradient(ellipse 60% 50% at 80% 70%, rgba(100, 50, 200, 0.15) 0%, transparent 50%),
+    radial-gradient(ellipse 50% 40% at 15% 80%, rgba(255, 180, 0, 0.08) 0%, transparent 45%),
+    linear-gradient(180deg, #030818 0%, #050a18 40%, #020610 100%);
+  pointer-events: none;
+}
+
+#cinematic-lights {
+  position: fixed;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+#code-rain {
+  z-index: 1;
+  opacity: 0.35 !important;
+}
+
+#canvas-bg {
+  z-index: 3;
+  opacity: 0.95;
+}
+
+/* Floating 3D tech props */
+.cinematic-tech-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
+  perspective: 1200px;
+  overflow: hidden;
+}
+
+.tech-float {
+  position: absolute;
+  opacity: 0.55;
+  filter: drop-shadow(0 0 20px rgba(0, 229, 255, 0.4));
+  animation: tech-drift var(--dur, 20s) ease-in-out infinite;
+  animation-delay: var(--delay, 0s);
+  transform-style: preserve-3d;
+}
+
+.tech-float img {
+  width: var(--size, 80px);
+  height: auto;
+  display: block;
+}
+
+.tech-float.laptop { --dur: 22s; --size: 100px; top: 15%; left: 5%; animation-name: tech-drift-laptop; }
+.tech-float.server { --dur: 26s; --size: 70px; top: 55%; right: 6%; animation-name: tech-drift-server; }
+.tech-float.code { --dur: 18s; --size: 90px; bottom: 20%; left: 8%; animation-name: tech-drift-code; }
+.tech-float.java { --dur: 24s; --size: 56px; top: 25%; right: 12%; animation-name: tech-drift-java; }
+.tech-float.angular { --dur: 20s; --size: 52px; bottom: 30%; right: 10%; animation-name: tech-drift-angular; }
+.tech-float.spring { --dur: 28s; --size: 50px; top: 65%; left: 15%; animation-name: tech-drift-spring; }
+.tech-float.docker { --dur: 23s; --size: 48px; top: 8%; right: 25%; animation-name: tech-drift-docker; }
+
+@keyframes tech-drift-laptop {
+  0%, 100% { transform: translate3d(0, 0, 0) rotateY(-15deg) rotateX(8deg); opacity: 0.45; }
+  50% { transform: translate3d(30px, -25px, 40px) rotateY(10deg) rotateX(-5deg); opacity: 0.7; }
+}
+
+@keyframes tech-drift-server {
+  0%, 100% { transform: translate3d(0, 0, 0) rotateY(20deg) scale(1); opacity: 0.4; }
+  50% { transform: translate3d(-35px, 20px, 30px) rotateY(-10deg) scale(1.08); opacity: 0.65; }
+}
+
+@keyframes tech-drift-code {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(-5deg); opacity: 0.35; }
+  50% { transform: translate3d(20px, -30px, 20px) rotate(8deg); opacity: 0.6; }
+}
+
+@keyframes tech-drift-java {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg) scale(1); }
+  33% { transform: translate3d(-20px, 15px, 25px) rotate(-12deg) scale(1.1); }
+  66% { transform: translate3d(15px, -20px, 15px) rotate(8deg) scale(0.95); }
+}
+
+@keyframes tech-drift-angular {
+  0%, 100% { transform: translate3d(0, 0, 0) rotateY(0deg); opacity: 0.5; }
+  50% { transform: translate3d(-25px, -15px, 35px) rotateY(25deg); opacity: 0.75; }
+}
+
+@keyframes tech-drift-spring {
+  0%, 100% { transform: translate3d(0, 0, 0); opacity: 0.4; }
+  50% { transform: translate3d(25px, -18px, 20px); opacity: 0.65; }
+}
+
+@keyframes tech-drift-docker {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); opacity: 0.35; }
+  50% { transform: translate3d(-15px, 25px, 30px) rotate(15deg); opacity: 0.55; }
+}
+
+/* Film grain overlay */
+.film-grain::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+  opacity: 0.04;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation: grain-shift 0.5s steps(4) infinite;
+}
+
+@keyframes grain-shift {
+  0%, 100% { transform: translate(0, 0); }
+  25% { transform: translate(-2%, -2%); }
+  50% { transform: translate(2%, 1%); }
+  75% { transform: translate(-1%, 2%); }
+}
+
+/* Enhanced scanlines + vignette (Marvel grade) */
+.cinematic-mode.scanlines::after {
+  background: repeating-linear-gradient(
+    0deg, transparent, transparent 2px,
+    rgba(0, 229, 255, 0.018) 2px, rgba(0, 229, 255, 0.018) 4px
+  );
+  z-index: 6;
+}
+
+.cinematic-mode.vignette::before {
+  background:
+    radial-gradient(ellipse at center, transparent 30%, rgba(0, 0, 0, 0.55) 100%),
+    radial-gradient(ellipse at 50% 0%, rgba(0, 229, 255, 0.06) 0%, transparent 50%);
+  z-index: 6;
+}
+
+/* Anamorphic lens flare bar (top) */
+.anamorphic-flare {
+  position: fixed;
+  top: 18%;
+  left: -10%;
+  width: 120%;
+  height: 2px;
+  background: linear-gradient(90deg,
+    transparent 0%,
+    rgba(0, 229, 255, 0) 20%,
+    rgba(255, 255, 255, 0.12) 45%,
+    rgba(0, 255, 200, 0.15) 50%,
+    rgba(255, 255, 255, 0.12) 55%,
+    rgba(0, 229, 255, 0) 80%,
+    transparent 100%
+  );
+  z-index: 5;
+  pointer-events: none;
+  animation: flare-pulse 8s ease-in-out infinite;
+  filter: blur(1px);
+}
+
+@keyframes flare-pulse {
+  0%, 100% { opacity: 0.4; transform: scaleX(0.95); }
+  50% { opacity: 0.9; transform: scaleX(1); }
+}
+
+@media (max-width: 768px) {
+  .tech-float { opacity: 0.3; --size: 60px !important; }
+  .tech-float.laptop, .tech-float.server { display: none; }
+}

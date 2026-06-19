@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Manoj A — Auto Portfolio with Voice | Java Platform Engineer">
+  <title>Manoj A | Auto Folio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Orbitron:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/auto-folio.css">
+  <link rel="stylesheet" href="css/cinematic-bg.css">
+</head>
+<body class="film-grain">
+  <div class="cinematic-bg-base"></div>
+  <canvas id="code-rain"></canvas>
+  <canvas id="canvas-bg"></canvas>
+  <canvas id="cinematic-lights"></canvas>
+
+  <div class="cinematic-tech-layer" aria-hidden="true">
+    <div class="tech-float laptop"><img src="assets/icons/laptop.svg" alt=""></div>
+    <div class="tech-float server"><img src="assets/icons/server.svg" alt=""></div>
+    <div class="tech-float code"><img src="assets/icons/code-block.svg" alt=""></div>
+    <div class="tech-float java"><img src="assets/icons/java.svg" alt=""></div>
+    <div class="tech-float angular"><img src="assets/icons/angular.svg" alt=""></div>
+    <div class="tech-float spring"><img src="assets/icons/springboot.svg" alt=""></div>
+  </div>
+
+  <div class="anamorphic-flare"></div>
+
+  <div class="auto-folio">
+    <div class="folio-progress" id="folio-progress"></div>
+
+    <div class="auto-play-badge">
+      <span class="rec-dot"></span> Voice Synced
+    </div>
+
+    <a href="index.html" class="folio-exit">← Full Site</a>
+
+    <div class="folio-slides">
+
+      <!-- Slide 1: Intro -->
+      <section class="folio-slide slide-cover" data-slide="intro">
+        <div class="slide-shape shape-1"></div>
+        <div class="slide-shape shape-2"></div>
+        <div class="slide-inner">
+          <span class="folio-tag">Portfolio 2026</span>
+          <h1>MANOJ A</h1>
+          <p class="folio-sub">Java Platform Engineer</p>
+          <p class="folio-year">Microservices · Spring Boot · Angular · AWS</p>
+        </div>
+      </section>
+
+      <!-- Slide 2: Profile & About -->
+      <section class="folio-slide slide-profile" data-slide="about">
+        <div class="slide-shape shape-3"></div>
+        <div class="slide-inner slide-profile">
+          <div class="profile-img-wrap">
+            <img src="assets/profile.png" alt="Manoj A" width="380" height="507">
+          </div>
+          <div>
+            <p class="slide-label">// About Me</p>
+            <h2>Manoj A</h2>
+            <p class="role">Java Full Stack Developer</p>
+            <p class="location">Thuraiyur, Tamil Nadu, India</p>
+            <div class="highlight-stats" style="margin-top:1.5rem;justify-content:flex-start">
+              <div class="highlight-stat"><div class="num">25+</div><div class="lbl">APIs</div></div>
+              <div class="highlight-stat"><div class="num">500+</div><div class="lbl">Users</div></div>
+              <div class="highlight-stat"><div class="num">99.9%</div><div class="lbl">Uptime</div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 3: Skills & Projects -->
+      <section class="folio-slide" data-slide="skills-projects">
+        <div class="slide-inner">
+          <p class="slide-label" style="text-align:center">// Skills &amp; Projects</p>
+          <h2 class="slide-grid-title">Tech Stack &amp; Work</h2>
+          <div class="tools-grid" style="margin-bottom:2rem">
+            <div class="tool-card"><img src="assets/icons/java.svg" alt="Java"><span>Java</span></div>
+            <div class="tool-card"><img src="assets/icons/springboot.svg" alt="Spring Boot"><span>Spring Boot</span></div>
+            <div class="tool-card"><img src="assets/icons/angular.svg" alt="Angular"><span>Angular</span></div>
+            <div class="tool-card"><img src="assets/icons/aws.svg" alt="AWS"><span>AWS</span></div>
+            <div class="tool-card"><img src="assets/icons/docker.svg" alt="Docker"><span>Docker</span></div>
+            <div class="tool-card"><img src="assets/icons/kafka.svg" alt="Kafka"><span>Kafka</span></div>
+          </div>
+          <div class="projects-slide-grid">
+            <div class="project-slide-card">
+              <h3>MySaleza</h3>
+              <p class="proj-sub">Enterprise CRM</p>
+              <p>Microservices CRM with JWT, RabbitMQ, AWS.</p>
+            </div>
+            <div class="project-slide-card">
+              <h3>ExpertHealth</h3>
+              <p class="proj-sub">Healthcare</p>
+              <p>Doctor, Patient, Admin portals with WebSocket.</p>
+            </div>
+            <div class="project-slide-card">
+              <h3>NexusERP</h3>
+              <p class="proj-sub">Telecom ERP</p>
+              <p>Multi-tenant Spring Cloud enterprise platform.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 4: Contact & End -->
+      <section class="folio-slide slide-contact slide-end-combined" data-slide="contact">
+        <div class="slide-shape shape-2"></div>
+        <div class="slide-shape shape-1"></div>
+        <div class="slide-inner" style="text-align:center">
+          <p class="slide-label">// Contact</p>
+          <h2 class="slide-grid-title">Let's Connect</h2>
+          <div class="contact-slide-grid" style="margin-bottom:2.5rem">
+            <a href="mailto:manojabhimanyuu@gmail.com?subject=Portfolio%20Inquiry&body=Hi%20Manoj%2C%20I%20viewed%20your%20portfolio." class="contact-slide-btn">
+              <img src="assets/icons/email.svg" alt=""> Email
+            </a>
+            <a href="https://wa.me/916382874156?text=Hi%20Manoj%2C%20I%20viewed%20your%20portfolio!" target="_blank" rel="noopener" class="contact-slide-btn">
+              <img src="assets/icons/whatsapp.svg" alt=""> WhatsApp
+            </a>
+            <a href="tel:+916382874156" class="contact-slide-btn">
+              <img src="assets/icons/phone.svg" alt=""> Call
+            </a>
+            <a href="https://linkedin.com/in/manoj-a" target="_blank" rel="noopener" class="contact-slide-btn">
+              <img src="assets/icons/linkedin.svg" alt=""> LinkedIn
+            </a>
+          </div>
+          <h2 style="font-family:Orbitron,sans-serif;font-size:2rem;background:linear-gradient(135deg,#00e5ff,#a855f7);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:1rem">Thank You</h2>
+          <div class="end-cta">
+            <a href="assets/ManojA_Resume.pdf" download class="end-btn end-btn-primary">Download Resume</a>
+            <a href="index.html" class="end-btn end-btn-secondary">Full Site</a>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- Voice caption synced to current slide -->
+    <div class="voice-caption-bar" id="voice-caption-bar">
+      <div class="voice-wave-mini" id="voice-wave" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <p id="voice-caption-text">Starting voice narration…</p>
+    </div>
+
+    <div class="folio-controls">
+      <button class="folio-btn" id="folio-prev" aria-label="Previous">◀</button>
+      <button class="folio-btn" id="folio-play" aria-label="Pause">⏸</button>
+      <button class="folio-btn" id="folio-voice" aria-label="Toggle voice" title="Toggle voice">🔊</button>
+      <div class="folio-dots" id="folio-dots"></div>
+      <span class="folio-counter" id="folio-counter">1 / 4</span>
+      <button class="folio-btn" id="folio-next" aria-label="Next">▶</button>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/code-rain.js"></script>
+  <script src="js/cinematic-lights.js"></script>
+  <script src="js/three-scene.js"></script>
+  <script src="js/auto-folio.js"></script>
+</body>
+</html>

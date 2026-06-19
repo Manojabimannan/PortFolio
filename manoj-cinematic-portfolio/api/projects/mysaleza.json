@@ -1,0 +1,26 @@
+{
+  "id": "mysaleza",
+  "slug": "mysaleza",
+  "name": "MySaleza",
+  "subtitle": "Enterprise CRM Platform",
+  "period": "Dec 2024 – Jan 2026",
+  "status": "completed",
+  "techStack": ["Angular 17", "Spring Boot", "Microservices", "MySQL", "RabbitMQ", "AWS", "Docker", "Jenkins"],
+  "description": "Modular microservices CRM covering Lead, Account, Opportunity, Product, Inventory, and Campaign modules.",
+  "highlights": [
+    "Architected modular microservices for Lead, Account, Opportunity, Product, Inventory, Campaign",
+    "JWT authentication and RBAC across all REST APIs",
+    "Reactive Forms and RxJS for real-time validation",
+    "MySQL indexing and schema tuning — 30% faster responses",
+    "RabbitMQ async workflows and background jobs",
+    "Automated PDF/Excel reporting for analytics",
+    "AWS Docker deployment with Jenkins CI/CD"
+  ],
+  "architecture": {
+    "frontend": "Angular 17 SPA with Reactive Forms",
+    "backend": "Spring Boot microservices per domain module",
+    "messaging": "RabbitMQ for async job processing",
+    "database": "MySQL with optimized indexing",
+    "deployment": "Docker containers on AWS via Jenkins"
+  }
+}

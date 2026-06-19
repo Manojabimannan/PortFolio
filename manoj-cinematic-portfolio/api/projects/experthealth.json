@@ -1,0 +1,23 @@
+{
+  "id": "experthealth",
+  "slug": "experthealth",
+  "name": "ExpertHealth",
+  "subtitle": "Healthcare Management System",
+  "period": "2024 – 2025",
+  "status": "completed",
+  "techStack": ["Angular", "Spring Boot", "JWT", "WebSocket", "MySQL"],
+  "description": "HIPAA-aligned healthcare platform with role-based portals and real-time notifications.",
+  "highlights": [
+    "Role-based portals for Doctor, Patient, and Admin",
+    "REST APIs for appointments, records, prescriptions",
+    "JWT + RBAC for HIPAA-aligned data security",
+    "WebSocket real-time appointment and system alerts",
+    "Caching and query optimization for API performance"
+  ],
+  "architecture": {
+    "frontend": "Angular role-based portals",
+    "backend": "Spring Boot REST + WebSocket",
+    "security": "JWT with RBAC per role",
+    "database": "MySQL with caching layer"
+  }
+}

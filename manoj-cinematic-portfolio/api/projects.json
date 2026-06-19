@@ -1,0 +1,81 @@
+{
+  "projects": [
+    {
+      "id": "mysaleza",
+      "slug": "mysaleza",
+      "name": "MySaleza",
+      "subtitle": "Enterprise CRM Platform",
+      "period": "Dec 2024 – Jan 2026",
+      "status": "completed",
+      "url": "/projects/mysaleza.html",
+      "apiUrl": "/api/projects/mysaleza.json",
+      "thumbnail": "/assets/projects/mysaleza-thumb.jpg",
+      "techStack": ["Angular 17", "Spring Boot", "Microservices", "MySQL", "RabbitMQ", "AWS", "Docker", "Jenkins"],
+      "description": "Modular microservices CRM covering Lead, Account, Opportunity, Product, Inventory, and Campaign modules with JWT-secured APIs and real-time Angular UX.",
+      "metrics": [
+        { "label": "Query Performance", "value": "+30%" },
+        { "label": "Modules", "value": "6" },
+        { "label": "Architecture", "value": "Event-Driven" }
+      ],
+      "highlights": [
+        "Architected modular microservices for Lead, Account, Opportunity, Product, Inventory, Campaign",
+        "JWT authentication and RBAC across all REST APIs",
+        "Reactive Forms and RxJS for real-time validation",
+        "MySQL indexing and schema tuning — 30% faster responses",
+        "RabbitMQ async workflows and background jobs",
+        "Automated PDF/Excel reporting for analytics",
+        "AWS Docker deployment with Jenkins CI/CD"
+      ]
+    },
+    {
+      "id": "experthealth",
+      "slug": "experthealth",
+      "name": "ExpertHealth",
+      "subtitle": "Healthcare Management System",
+      "period": "2024 – 2025",
+      "status": "completed",
+      "url": "/projects/experthealth.html",
+      "apiUrl": "/api/projects/experthealth.json",
+      "thumbnail": "/assets/projects/experthealth-thumb.jpg",
+      "techStack": ["Angular", "Spring Boot", "JWT", "WebSocket", "MySQL"],
+      "description": "HIPAA-aligned healthcare platform with role-based Doctor, Patient, and Admin portals, real-time notifications, and secure medical record management.",
+      "metrics": [
+        { "label": "Portals", "value": "3" },
+        { "label": "Real-time", "value": "WebSocket" },
+        { "label": "Security", "value": "HIPAA-aligned" }
+      ],
+      "highlights": [
+        "Role-based portals for Doctor, Patient, and Admin",
+        "REST APIs for appointments, records, prescriptions",
+        "JWT + RBAC for HIPAA-aligned data security",
+        "WebSocket real-time appointment and system alerts",
+        "Caching and query optimization for API performance"
+      ]
+    },
+    {
+      "id": "nexuserp",
+      "slug": "nexuserp",
+      "name": "NexusERP",
+      "subtitle": "Telecom ERP Platform",
+      "period": "Ongoing",
+      "status": "in-progress",
+      "url": "/projects/nexuserp.html",
+      "apiUrl": "/api/projects/nexuserp.json",
+      "thumbnail": "/assets/projects/nexuserp-thumb.jpg",
+      "techStack": ["Angular", "Spring Boot", "Spring Cloud", "Multi-tenant", "JWT", "RBAC"],
+      "description": "Scalable multi-tenant ERP for telecom with Company, Customer, Employee, and Project modules, bulk import, and enterprise-grade security.",
+      "metrics": [
+        { "label": "Tenancy", "value": "Multi-tenant" },
+        { "label": "Modules", "value": "4+" },
+        { "label": "Scale", "value": "Enterprise" }
+      ],
+      "highlights": [
+        "Multi-tenant ERP: Company, Customer, Employee, Project",
+        "Spring Cloud microservices architecture",
+        "Fine-grained JWT RBAC policies",
+        "Bulk data import and document management",
+        "Database schema optimization for high-volume datasets"
+      ]
+    }
+  ]
+}

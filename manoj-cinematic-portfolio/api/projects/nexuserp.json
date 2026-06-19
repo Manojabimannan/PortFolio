@@ -1,0 +1,23 @@
+{
+  "id": "nexuserp",
+  "slug": "nexuserp",
+  "name": "NexusERP",
+  "subtitle": "Telecom ERP Platform",
+  "period": "Ongoing",
+  "status": "in-progress",
+  "techStack": ["Angular", "Spring Boot", "Spring Cloud", "Multi-tenant", "JWT", "RBAC"],
+  "description": "Scalable multi-tenant ERP for telecom enterprises.",
+  "highlights": [
+    "Multi-tenant ERP: Company, Customer, Employee, Project",
+    "Spring Cloud microservices architecture",
+    "Fine-grained JWT RBAC policies",
+    "Bulk data import and document management",
+    "Database schema optimization for high-volume datasets"
+  ],
+  "architecture": {
+    "frontend": "Angular enterprise UI components",
+    "backend": "Spring Cloud microservices",
+    "tenancy": "Multi-tenant data isolation",
+    "security": "JWT with fine-grained RBAC"
+  }
+}
